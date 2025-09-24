@@ -3,4 +3,4 @@
   * [[Using And Making Libraries]]
   * **Modding Best Practices**
     * **Universal**
-      * [[HActs, Talks | Modding-Best-Practices-(Modding-Best-Practices-(HActs,-Talks))]]
+      * [[HActs, Talks | Modding-Best-Practices-(HActs,-Talks)]]
