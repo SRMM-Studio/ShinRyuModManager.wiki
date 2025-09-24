@@ -1,0 +1,2 @@
+-Don't repack them and both have a folder (`hact/my_hact.par` and `hact/my_hact` or `cmn.par` and `cmn` existing together)<br>
+-Ideally dont mix pars and folders (`cmn` and `ptc` are folders but `000.par` exists) and stick to using only folders
